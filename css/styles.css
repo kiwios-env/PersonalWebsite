@@ -3,3 +3,17 @@
   color: magenta;
   background-color: black;
 }
+
+table, th, td {
+  border: 1px solid magenta;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+tbody tr:hover td {
+  background-color: lime;
+}
