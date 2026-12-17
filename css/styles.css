@@ -25,3 +25,12 @@ table {
 tbody tr:hover td {
   background-color: lime;
 }
+
+ul {
+  list-style-type: none;
+  display: flex;
+}
+
+li {
+  padding: 5px;
+}
